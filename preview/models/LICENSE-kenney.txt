@@ -1,0 +1,14 @@
+city-kit.glb: low-poly models by Kenney (www.kenney.nl), licence: Creative Commons Zero (CC0 1.0)
+http://creativecommons.org/publicdomain/zero/1.0/
+"You can use this content for personal, educational, and commercial purposes."
+Crediting Kenney is not required; we credit them with thanks.
+
+The models were merged into one file, quantized and renamed by file name (no other changes).
+
+From "Starter Kit City Builder" (assets CC0, per its README), https://github.com/KenneyNL/Starter-Kit-City-Builder
+  building-small-a, building-small-b, building-small-c, building-small-d,
+  grass-trees, grass-trees-tall, pavement-fountain
+From "City Kit (Commercial)" (License.txt: CC0), copy found in https://github.com/ShibaInu0817/landlord-island (assets/buildings)
+  house-a, house-b, house-c, tower-a, tower-b, tower-c, tower-d   (Kenney "building-sample-*" models)
+From "Car Kit" 3.1 (License.txt: CC0), copy found in https://github.com/Arslan12216775/kenney_car-kit
+  sedan, taxi, suv, van, delivery, cone
